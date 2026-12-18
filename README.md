@@ -299,12 +299,12 @@ After testing:
 - Auto Scaling minimum and desired capacities reduced to zero.
 - Remaining application instances terminated.
 - Application Load Balancer deleted.
-- RDS database stopped temporarily.
+- RDS database initially stopped, then permanently deleted after database connectivity and SQL testing were completed.
 - Billing and storage resources reviewed.
 
 The VPC and reusable infrastructure configurations were retained for future development.
 
-Stopped RDS instances may continue generating storage and backup usage and automatically restart after seven days.
+Stopping the database was a temporary cost-control measure, not permanent cleanup. I subsequently deleted it to avoid continued instance and storage usage. Any retained backups or snapshots must be reviewed separately.
 
 ## Production Improvements
 
